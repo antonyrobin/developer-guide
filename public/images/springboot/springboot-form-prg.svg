@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" role="img" aria-labelledby="t d">
+  <title id="t">HTML Form Flow: GET → POST → Redirect → GET</title>
+  <desc id="d">Post/Redirect/Get: show an empty form, post it, re-show with errors if validation fails, otherwise save and redirect with a flash message.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="370" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">HTML Form Flow: GET → POST → Redirect → GET</text>
+  <rect x="20" y="100" width="160" height="70" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="100.0" y="122.0" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">1. GET /products/new</text>
+  <text x="100.0" y="139.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">form with empty</text>
+  <text x="100.0" y="156.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">th:object</text>
+  <rect x="220" y="100" width="170" height="70" rx="8" fill="#2a1f0b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="305.0" y="122.0" text-anchor="middle" fill="#f59e0b" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">2. POST /products</text>
+  <text x="305.0" y="139.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">@Valid @ModelAttribute</text>
+  <text x="305.0" y="156.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">BindingResult</text>
+  <rect x="440" y="85" width="140" height="52" rx="8" fill="#2a1212" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="510.0" y="106.5" text-anchor="middle" fill="#ef4444" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">has errors?</text>
+  <text x="510.0" y="123.5" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">re-render form</text>
+  <rect x="440" y="155" width="140" height="60" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="510.0" y="172.0" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">valid</text>
+  <text x="510.0" y="189.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">service.save(...)</text>
+  <text x="510.0" y="206.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">flash "Saved!"</text>
+  <rect x="620" y="155" width="120" height="60" rx="8" fill="#1f1433" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="680.0" y="180.5" text-anchor="middle" fill="#a855f7" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">3. 302 Redirect</text>
+  <text x="680.0" y="197.5" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">/products</text>
+  <rect x="620" y="260" width="120" height="60" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="680.0" y="285.5" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">4. GET /products</text>
+  <text x="680.0" y="302.5" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">list + message</text>
+  <path d="M180 135 L218 135" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="199.0" y="127.0" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">submit</text>
+  <path d="M390 125 L438 112" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="414.0" y="112.5" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">yes</text>
+  <path d="M390 150 L438 180" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="414.0" y="179.0" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">no</text>
+  <path d="M440 98 C 300 50, 160 50, 100 98" stroke="#ef4444" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="270" y="52" text-anchor="middle" fill="#ef4444" font-size="10" font-family="system-ui" xml:space="preserve">same page + field errors (th:errors)</text>
+  <path d="M580 185 L618 185" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M680 215 L680 258" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="20" y="250" width="570" height="100" rx="8" fill="#111827" stroke="#475569" stroke-width="1.5"/>
+  <text x="305" y="274" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">Why redirect after POST?</text>
+  <text x="305" y="298" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Refreshing the page after a redirect repeats a harmless GET,</text>
+  <text x="305" y="316" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">not the POST — so the form is never submitted twice.</text>
+  <text x="305" y="336" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">RedirectAttributes.addFlashAttribute survives exactly one redirect.</text>
+</svg>

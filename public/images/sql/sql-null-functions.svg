@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-labelledby="t d">
+  <title id="t">NULL Functions: COALESCE, ISNULL, IFNULL, NVL, NULLIF</title>
+  <desc id="d">COALESCE returns the first non-null argument; table of equivalent functions per database.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="340" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">NULL Functions: COALESCE, ISNULL, IFNULL, NVL, NULLIF</text>
+  <text x="215.0" y="62" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">first non-NULL wins</text>
+  <rect x="20" y="70" width="390" height="112" rx="6" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="20" y="70" width="390" height="28" rx="6" fill="#3b82f6" fill-opacity="0.25"/>
+  <text x="60.0" y="91" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">mobile</text>
+  <text x="140.0" y="91" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">phone</text>
+  <text x="295.0" y="91" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">COALESCE(mobile, phone, 'n/a')</text>
+  <path d="M20 98 H410" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">912…</text>
+  <text x="140.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">213…</text>
+  <text x="295.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">912…</text>
+  <path d="M20 126 H410" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="147" text-anchor="middle" fill="#64748b" font-size="11" font-family="monospace" font-style="italic" xml:space="preserve">NULL</text>
+  <text x="140.0" y="147" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">213…</text>
+  <text x="295.0" y="147" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">213…</text>
+  <path d="M20 154 H410" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="175" text-anchor="middle" fill="#64748b" font-size="11" font-family="monospace" font-style="italic" xml:space="preserve">NULL</text>
+  <text x="140.0" y="175" text-anchor="middle" fill="#64748b" font-size="11" font-family="monospace" font-style="italic" xml:space="preserve">NULL</text>
+  <text x="295.0" y="175" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">n/a</text>
+  <text x="590.0" y="62" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">same idea, different names</text>
+  <rect x="440" y="70" width="300" height="140" rx="6" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="440" y="70" width="300" height="28" rx="6" fill="#22c55e" fill-opacity="0.25"/>
+  <text x="510.0" y="91" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">database</text>
+  <text x="660.0" y="91" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">two-arg replace</text>
+  <path d="M440 98 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="510.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">SQL Server</text>
+  <text x="660.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">ISNULL(x, 0)</text>
+  <path d="M440 126 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="510.0" y="147" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">MySQL / SQLite</text>
+  <text x="660.0" y="147" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">IFNULL(x, 0)</text>
+  <path d="M440 154 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="510.0" y="175" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Oracle</text>
+  <text x="660.0" y="175" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">NVL(x, 0)</text>
+  <path d="M440 182 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="510.0" y="203" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">All (standard)</text>
+  <text x="660.0" y="203" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">COALESCE(x, 0)</text>
+  <rect x="20" y="222" width="720" height="102" rx="8" fill="#111827" stroke="#475569" stroke-width="1.5"/>
+  <text x="380" y="246" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">NULLIF(a, b) does the opposite: returns NULL when a = b, else a.</text>
+  <text x="380" y="270" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="monospace" xml:space="preserve">total / NULLIF(qty, 0)   →  NULL instead of a divide-by-zero error</text>
+  <text x="380" y="294" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Prefer COALESCE: it is standard, takes many arguments and works everywhere.</text>
+  <text x="380" y="312" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">ISNULL in SQL Server takes the type of the first argument; COALESCE uses the widest type.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-labelledby="t d">
+  <title id="t">SQL Aliases &amp; Comments</title>
+  <desc id="d">An annotated query showing a block comment, single-line comment, column alias and table alias, and the renamed result header.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="330" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">SQL Aliases &amp; Comments</text>
+  <rect x="20" y="55" width="450" height="170" rx="8" fill="#111827" stroke="#475569" stroke-width="1.5"/>
+  <text x="36" y="85" text-anchor="start" fill="#22c55e" font-size="12" font-family="monospace" xml:space="preserve">/* Top earners per department */</text>
+  <text x="36" y="109" text-anchor="start" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">SELECT e.name        AS employee,</text>
+  <text x="36" y="133" text-anchor="start" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">       d.name        AS department,</text>
+  <text x="36" y="157" text-anchor="start" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">       e.salary * 12 AS "Annual Pay"</text>
+  <text x="36" y="181" text-anchor="start" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">FROM   employees   AS e</text>
+  <text x="36" y="205" text-anchor="start" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">JOIN   departments d ON d.id = e.dept_id;</text>
+  <text x="36" y="157" font-family="monospace" font-size="12" fill="transparent">.</text>
+  <path d="M478 81 L508 81" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="514" y="85" text-anchor="start" fill="#22c55e" font-size="11" font-family="system-ui" xml:space="preserve">block comment /* … */</text>
+  <path d="M478 105 L508 105" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="514" y="109" text-anchor="start" fill="#3b82f6" font-size="11" font-family="system-ui" xml:space="preserve">column alias</text>
+  <path d="M478 153 L508 153" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="514" y="157" text-anchor="start" fill="#3b82f6" font-size="11" font-family="system-ui" xml:space="preserve">alias in quotes + -- comment</text>
+  <path d="M478 177 L508 177" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="514" y="181" text-anchor="start" fill="#f59e0b" font-size="11" font-family="system-ui" xml:space="preserve">table alias (AS optional)</text>
+  <path d="M478 201 L508 201" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="514" y="205" text-anchor="start" fill="#f59e0b" font-size="11" font-family="system-ui" xml:space="preserve">short alias d</text>
+  <text x="312" y="157" text-anchor="start" fill="#22c55e" font-size="12" font-family="monospace" xml:space="preserve">-- yearly</text>
+  <rect x="20" y="250" width="450" height="44" rx="6" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="20" y="250" width="450" height="22" rx="6" fill="#3b82f6" fill-opacity="0.25"/>
+  <text x="95.0" y="265" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">employee</text>
+  <text x="245.0" y="265" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">department</text>
+  <text x="395.0" y="265" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">Annual Pay</text>
+  <path d="M20 272 H470" stroke="#475569" stroke-width="0.6"/>
+  <text x="95.0" y="287" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Ana</text>
+  <text x="245.0" y="287" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Engineering</text>
+  <text x="395.0" y="287" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">60000</text>
+  <text x="570" y="266" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Aliases rename output columns</text>
+  <text x="570" y="286" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">and shorten table names.</text>
+  <text x="570" y="306" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Comments are ignored by the engine.</text>
+</svg>

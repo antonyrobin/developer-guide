@@ -4,6 +4,9 @@
  * unchanged in the Playground; dialect differences are noted in the text.
  */
 
+import fundamentals from './sql/fundamentals.js';
+import queries from './sql/queries.js';
+
 // Small sample schema prepended to examples so each one runs on its own.
 const HR = `-- Sample data -------------------------------------------------
 CREATE TABLE departments (id INTEGER PRIMARY KEY, name TEXT NOT NULL);
@@ -227,6 +230,7 @@ DROP INDEX idx_accounts_owner;`,
     {
       title: 'Aggregates, GROUP BY & HAVING',
       after: 'CRUD Operations & Filtering',
+      image: '/images/sql/sql-group-by.svg',
       content: `Aggregate functions collapse many rows into one value: \`COUNT\`, \`SUM\`, \`AVG\`, \`MIN\`, \`MAX\` (plus \`STRING_AGG\`/\`GROUP_CONCAT\` for text).
 
 ### Logical query order
@@ -279,6 +283,7 @@ FROM employees;`,
     {
       title: 'Subqueries & EXISTS',
       after: 'JOINs, Self Joins & Relationships',
+      image: '/images/sql/sql-subquery.svg',
       content: `A **subquery** is a query nested inside another. Where it appears determines what it must return:
 
 | Location | Returns | Example |
@@ -333,6 +338,7 @@ ORDER BY pct_of_payroll DESC;`,
     {
       title: 'CASE, NULL Handling & Common Functions',
       after: 'Subqueries & EXISTS',
+      image: '/images/sql/sql-case.svg',
       content: `### CASE expressions
 
 \`CASE WHEN condition THEN value … ELSE value END\` adds if/else logic anywhere an expression is allowed: SELECT, ORDER BY, GROUP BY, even inside aggregates.
@@ -387,6 +393,7 @@ SELECT 100 / NULLIF(0, 0)       AS safe_division;                            -- 
     {
       title: 'Transactions, ACID & Isolation',
       after: 'Stored Procedures',
+      image: '/images/sql/sql-acid.svg',
       content: `A **transaction** groups statements into one all-or-nothing unit.
 
 ### ACID
@@ -563,5 +570,7 @@ FROM grp GROUP BY user_id, island;`,
         'date − ROW_NUMBER() groups consecutive values (gaps and islands).',
       ],
     },
+    ...fundamentals,
+    ...queries,
   ],
 };

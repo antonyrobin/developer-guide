@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-labelledby="t d">
+  <title id="t">SELECT: Written Order vs Execution Order</title>
+  <desc id="d">Clauses are written SELECT FROM WHERE GROUP BY HAVING ORDER BY LIMIT but logically evaluated FROM WHERE GROUP BY HAVING SELECT DISTINCT ORDER BY LIMIT.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="400" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">SELECT: Written Order vs Execution Order</text>
+  <text x="130" y="60" text-anchor="middle" fill="#3b82f6" font-size="13" font-family="system-ui" font-weight="bold" xml:space="preserve">You write</text>
+  <text x="470" y="60" text-anchor="middle" fill="#22c55e" font-size="13" font-family="system-ui" font-weight="bold" xml:space="preserve">The engine evaluates</text>
+  <rect x="40" y="72" width="180" height="34" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="130.0" y="93.0" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">SELECT DISTINCT</text>
+  <rect x="40" y="114" width="180" height="34" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="130.0" y="135.0" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">FROM / JOIN</text>
+  <rect x="40" y="156" width="180" height="34" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="130.0" y="177.0" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">WHERE</text>
+  <rect x="40" y="198" width="180" height="34" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="130.0" y="219.0" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">GROUP BY</text>
+  <rect x="40" y="240" width="180" height="34" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="130.0" y="261.0" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">HAVING</text>
+  <rect x="40" y="282" width="180" height="34" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="130.0" y="303.0" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">ORDER BY</text>
+  <rect x="40" y="324" width="180" height="34" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="130.0" y="345.0" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">LIMIT / TOP</text>
+  <rect x="380" y="72" width="180" height="34" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="470.0" y="93.0" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">1. FROM / JOIN</text>
+  <text x="575" y="93" text-anchor="start" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">pick tables, combine rows</text>
+  <path d="M470 106 L470 114" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="380" y="114" width="180" height="34" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="470.0" y="135.0" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">2. WHERE</text>
+  <text x="575" y="135" text-anchor="start" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">filter rows</text>
+  <path d="M470 148 L470 156" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="380" y="156" width="180" height="34" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="470.0" y="177.0" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">3. GROUP BY</text>
+  <text x="575" y="177" text-anchor="start" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">make groups</text>
+  <path d="M470 190 L470 198" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="380" y="198" width="180" height="34" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="470.0" y="219.0" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">4. HAVING</text>
+  <text x="575" y="219" text-anchor="start" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">filter groups</text>
+  <path d="M470 232 L470 240" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="380" y="240" width="180" height="34" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="470.0" y="261.0" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">5. SELECT DISTINCT</text>
+  <text x="575" y="261" text-anchor="start" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">compute columns, aliases, dedupe</text>
+  <path d="M470 274 L470 282" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="380" y="282" width="180" height="34" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="470.0" y="303.0" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">6. ORDER BY</text>
+  <text x="575" y="303" text-anchor="start" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">sort result</text>
+  <path d="M470 316 L470 324" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="380" y="324" width="180" height="34" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="470.0" y="345.0" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">7. LIMIT / TOP</text>
+  <text x="575" y="345" text-anchor="start" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">keep first N rows</text>
+  <path d="M220 89 C 300 89, 300 257, 378 257" stroke="#334155" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M220 131 C 300 131, 300 89, 378 89" stroke="#334155" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M220 173 C 300 173, 300 131, 378 131" stroke="#334155" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M220 215 C 300 215, 300 173, 378 173" stroke="#334155" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M220 257 C 300 257, 300 215, 378 215" stroke="#334155" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M220 299 C 300 299, 300 299, 378 299" stroke="#334155" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M220 341 C 300 341, 300 341, 378 341" stroke="#334155" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="380" y="388" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">That is why WHERE cannot use a SELECT alias or an aggregate, but ORDER BY can.</text>
+</svg>

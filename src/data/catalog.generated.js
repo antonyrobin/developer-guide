@@ -355,14 +355,14 @@ export const catalog = {
     "file": "springboot",
     "title": "Spring Boot",
     "description": "Java framework for enterprise applications.",
-    "sectionCount": 15
+    "sectionCount": 23
   },
   "sql": {
     "id": "sql",
     "file": "sql",
     "title": "SQL Database",
     "description": "Relational database management with structured queries.",
-    "sectionCount": 23
+    "sectionCount": 36
   },
   "ssrs": {
     "id": "ssrs",

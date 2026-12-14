@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="t d">
+  <title id="t">SQL Data Types &amp; Length</title>
+  <desc id="d">Data type families: numeric, string, date/time and others, plus how CHAR, VARCHAR and DECIMAL lengths are stored.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="470" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">SQL Data Types &amp; Length</text>
+  <rect x="20" y="50" width="170" height="190" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="105" y="74" text-anchor="middle" fill="#3b82f6" font-size="14" font-family="system-ui" font-weight="bold" xml:space="preserve">Numeric</text>
+  <text x="34" y="100" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">TINYINT     1 B</text>
+  <text x="34" y="123" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">SMALLINT    2 B</text>
+  <text x="34" y="146" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">INT         4 B</text>
+  <text x="34" y="169" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">BIGINT      8 B</text>
+  <text x="34" y="192" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">DECIMAL(p,s) exact</text>
+  <text x="34" y="215" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">FLOAT/REAL  approx</text>
+  <rect x="202" y="50" width="170" height="190" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="287" y="74" text-anchor="middle" fill="#22c55e" font-size="14" font-family="system-ui" font-weight="bold" xml:space="preserve">String</text>
+  <text x="216" y="100" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">CHAR(n)    fixed</text>
+  <text x="216" y="123" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">VARCHAR(n) variable</text>
+  <text x="216" y="146" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">TEXT       large</text>
+  <text x="216" y="169" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">NCHAR(n)   Unicode</text>
+  <text x="216" y="192" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">NVARCHAR(n) Unicode</text>
+  <text x="216" y="215" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">ENUM (MySQL)</text>
+  <rect x="384" y="50" width="170" height="190" rx="8" fill="#2a1f0b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="469" y="74" text-anchor="middle" fill="#f59e0b" font-size="14" font-family="system-ui" font-weight="bold" xml:space="preserve">Date / Time</text>
+  <text x="398" y="100" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">DATE       2026-12-14</text>
+  <text x="398" y="123" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">TIME       14:30:00</text>
+  <text x="398" y="146" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">DATETIME</text>
+  <text x="398" y="169" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">TIMESTAMP (+ zone)</text>
+  <text x="398" y="192" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">INTERVAL (PG)</text>
+  <text x="398" y="215" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">YEAR (MySQL)</text>
+  <rect x="566" y="50" width="170" height="190" rx="8" fill="#1f1433" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="651" y="74" text-anchor="middle" fill="#a855f7" font-size="14" font-family="system-ui" font-weight="bold" xml:space="preserve">Other</text>
+  <text x="580" y="100" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">BOOLEAN / BIT</text>
+  <text x="580" y="123" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">BLOB / VARBINARY</text>
+  <text x="580" y="146" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">JSON / JSONB</text>
+  <text x="580" y="169" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">UUID / GUID</text>
+  <text x="580" y="192" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">XML</text>
+  <text x="580" y="215" text-anchor="start" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">ARRAY (PG)</text>
+  <text x="200" y="272" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">CHAR(10) vs VARCHAR(10) storing "SQL"</text>
+  <rect x="30" y="284" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="44" y="303" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">S</text>
+  <rect x="60" y="284" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="74" y="303" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">Q</text>
+  <rect x="90" y="284" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="104" y="303" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">L</text>
+  <rect x="120" y="284" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="134" y="303" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="monospace" xml:space="preserve">␣</text>
+  <rect x="150" y="284" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="164" y="303" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="monospace" xml:space="preserve">␣</text>
+  <rect x="180" y="284" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="194" y="303" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="monospace" xml:space="preserve">␣</text>
+  <rect x="210" y="284" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="224" y="303" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="monospace" xml:space="preserve">␣</text>
+  <rect x="240" y="284" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="254" y="303" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="monospace" xml:space="preserve">␣</text>
+  <rect x="270" y="284" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="284" y="303" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="monospace" xml:space="preserve">␣</text>
+  <rect x="300" y="284" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="314" y="303" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="monospace" xml:space="preserve">␣</text>
+  <text x="345" y="303" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">10 bytes (padded)</text>
+  <rect x="30" y="322" width="28" height="28" rx="3" fill="#2a1f0b" stroke="#f59e0b" stroke-width="1"/>
+  <text x="44" y="341" text-anchor="middle" fill="#f59e0b" font-size="11" font-family="monospace" xml:space="preserve">3</text>
+  <rect x="60" y="322" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="74" y="341" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">S</text>
+  <rect x="90" y="322" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="104" y="341" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">Q</text>
+  <rect x="120" y="322" width="28" height="28" rx="3" fill="#0f2419" stroke="#22c55e" stroke-width="1"/>
+  <text x="134" y="341" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="monospace" xml:space="preserve">L</text>
+  <text x="160" y="341" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">length prefix + 3 bytes</text>
+  <text x="30" y="378" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">n = max characters. 11 chars into VARCHAR(10) → error.</text>
+  <text x="30" y="395" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">CHAR: fixed codes ("PT") · VARCHAR: names, e-mails.</text>
+  <text x="600" y="272" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">DECIMAL(7, 2)</text>
+  <rect x="500" y="284" width="23" height="30" rx="3" fill="#111c33" stroke="#3b82f6" stroke-width="1"/>
+  <text x="511.5" y="304" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="monospace" xml:space="preserve">1</text>
+  <rect x="525" y="284" width="23" height="30" rx="3" fill="#111c33" stroke="#3b82f6" stroke-width="1"/>
+  <text x="536.5" y="304" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="monospace" xml:space="preserve">2</text>
+  <rect x="550" y="284" width="23" height="30" rx="3" fill="#111c33" stroke="#3b82f6" stroke-width="1"/>
+  <text x="561.5" y="304" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="monospace" xml:space="preserve">3</text>
+  <rect x="575" y="284" width="23" height="30" rx="3" fill="#111c33" stroke="#3b82f6" stroke-width="1"/>
+  <text x="586.5" y="304" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="monospace" xml:space="preserve">4</text>
+  <rect x="600" y="284" width="23" height="30" rx="3" fill="#111c33" stroke="#3b82f6" stroke-width="1"/>
+  <text x="611.5" y="304" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="monospace" xml:space="preserve">5</text>
+  <rect x="625" y="284" width="23" height="30" rx="3" fill="#1e293b" stroke="#94a3b8" stroke-width="1"/>
+  <text x="636.5" y="304" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="monospace" xml:space="preserve">.</text>
+  <rect x="650" y="284" width="23" height="30" rx="3" fill="#2a1020" stroke="#ec4899" stroke-width="1"/>
+  <text x="661.5" y="304" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="monospace" xml:space="preserve">6</text>
+  <rect x="675" y="284" width="23" height="30" rx="3" fill="#2a1020" stroke="#ec4899" stroke-width="1"/>
+  <text x="686.5" y="304" text-anchor="middle" fill="#e2e8f0" font-size="13" font-family="monospace" xml:space="preserve">7</text>
+  <text x="600" y="334" text-anchor="middle" fill="#3b82f6" font-size="11" font-family="system-ui" xml:space="preserve">precision p = 7 digits total</text>
+  <text x="600" y="352" text-anchor="middle" fill="#ec4899" font-size="11" font-family="system-ui" xml:space="preserve">scale s = 2 after the point</text>
+  <text x="600" y="378" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Max value 99999.99</text>
+  <text x="600" y="395" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Use for money — never FLOAT</text>
+  <rect x="20" y="415" width="720" height="40" rx="8" fill="#111827" stroke="#475569" stroke-width="1.5"/>
+  <text x="380" y="440" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" xml:space="preserve">Rule of thumb: pick the smallest type that safely fits the data — it saves disk, memory and index size.</text>
+</svg>

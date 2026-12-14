@@ -132,9 +132,9 @@ export const courseSEO = {
     keywords: 'Java reports, Java report development, JasperReports, Jaspersoft Studio, JRXML, iText, Java PDF generation, Apache POI, Java Excel export, Java reporting tools, BIRT, report templates, Spring Boot reports, export to PDF, export to Excel, Java charts, business reports',
   },
   'spring-boot': {
-    title: 'Spring Boot Tutorial — REST APIs, Spring Data JPA, Security & Microservices',
-    description: 'Spring Boot tutorial: auto-configuration, REST controllers, Spring Data JPA, validation, exception handling, Spring Security with JWT, testing and microservices.',
-    keywords: 'Spring Boot, Spring Boot tutorial, Spring Boot 3, Spring Framework, Spring Boot REST API, Spring MVC, RestController, Spring Data JPA, Hibernate, Spring Boot validation, exception handling, Spring Security, JWT authentication, OAuth2, Spring Boot testing, JUnit, Mockito, Spring Boot microservices, Spring Cloud, application.properties, Actuator, dependency injection, Spring Boot interview questions',
+    title: 'Spring Boot Tutorial — Run the App, Web Pages, REST APIs, JPA & Security',
+    description: 'Spring Boot tutorial: install and run the app, Thymeleaf web pages and forms, step-by-step REST API development, OpenAPI docs, Spring Data JPA, validation, Spring Security with JWT and testing.',
+    keywords: 'Spring Boot, Spring Boot tutorial, how to run Spring Boot application, mvnw spring-boot:run, gradlew bootRun, java -jar, Spring Initializr, Thymeleaf, Spring MVC web pages, Spring Boot forms, CRUD web app, REST API design, build REST API step by step, OpenAPI, Swagger UI, springdoc, CORS, API versioning, file upload, Spring Boot 3, Spring Framework, Spring Boot REST API, Spring MVC, RestController, Spring Data JPA, Hibernate, Spring Boot validation, exception handling, Spring Security, JWT authentication, OAuth2, Spring Boot testing, JUnit, Mockito, Spring Boot microservices, Spring Cloud, application.properties, Actuator, dependency injection, Spring Boot interview questions',
   },
   'dotnet-api': {
     title: 'ASP.NET Core Web API Tutorial — REST, EF Core, JWT Auth & Middleware',
@@ -179,7 +179,7 @@ export const courseSEO = {
   sql: {
     title: 'SQL Tutorial — Queries, Joins, Indexes, Stored Procedures & Optimization',
     description: 'SQL tutorial and cheat sheet: SELECT, WHERE, JOINs, GROUP BY, subqueries, CTEs, window functions, indexes, normalization, transactions and query optimization.',
-    keywords: 'SQL, SQL tutorial, SQL cheat sheet, learn SQL, SQL queries, SELECT statement, WHERE clause, SQL joins, inner join, left join, GROUP BY, HAVING, subqueries, CTE, window functions, ROW_NUMBER, indexes, normalization, primary key, foreign key, stored procedures, triggers, views, transactions, ACID, SQL Server, MySQL, query optimization, SQL interview questions',
+    keywords: 'SQL, SQL tutorial, SQL cheat sheet, learn SQL, what is data, what is a database, what is DBMS, SQL data types, DDL, DML, DCL, TCL, GRANT, REVOKE, COMMIT, ROLLBACK, SAVEPOINT, AUTO INCREMENT, IDENTITY, comparison operators, arithmetic operators, AND OR NOT, ORDER BY, TOP, LIMIT, DISTINCT, right join, full join, cross join, self join, SQL aliases, SQL comments, COALESCE, ISNULL, CASE expression, EXISTS, SQL queries, SELECT statement, WHERE clause, SQL joins, inner join, left join, GROUP BY, HAVING, subqueries, CTE, window functions, ROW_NUMBER, indexes, normalization, primary key, foreign key, stored procedures, triggers, views, transactions, ACID, SQL Server, MySQL, query optimization, SQL interview questions',
   },
   postgresql: {
     title: 'PostgreSQL Tutorial — Queries, JSONB, Indexes, Performance & Replication',

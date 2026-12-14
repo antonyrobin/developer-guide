@@ -5,7 +5,8 @@
  *   {
  *     examples: { '<existing section title>': [example, ...] },   // appended to that section
  *     sections: [{ ...section, after: '<existing section title>' }] // inserted after `after`
- *   }                                                              // (or before "Best Practices" when omitted)
+ *   }                                                              // or before `before`
+ *                                                                  // (or before "Best Practices" when both omitted)
  *
  * Example shape: { title, language, code, explanation?, output? }
  */
@@ -24,9 +25,12 @@ export function mergeCourse(base, extension) {
     target.examples = [...(target.examples || []), ...examples];
   }
 
-  for (const { after, ...section } of extension.sections || []) {
+  for (const { after, before, ...section } of extension.sections || []) {
     let index;
-    if (after) {
+    if (before) {
+      index = sections.findIndex(s => s.title === before);
+      if (index === -1) console.warn(`[mergeCourse] ${base.id}: no section titled "${before}"`);
+    } else if (after) {
       index = sections.findIndex(s => s.title === after);
       if (index === -1) console.warn(`[mergeCourse] ${base.id}: no section titled "${after}"`);
       else index += 1;

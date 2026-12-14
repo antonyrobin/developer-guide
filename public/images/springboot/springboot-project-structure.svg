@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" role="img" aria-labelledby="t d">
+  <title id="t">Spring Boot Project Structure</title>
+  <desc id="d">Maven project layout: pom.xml, src/main/java with controller, service, repository, model and dto packages, src/main/resources with templates, static and application.yml, and src/test.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="440" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">Spring Boot Project Structure</text>
+  <text x="36" y="64.0" text-anchor="start" fill="#94a3b8" font-size="12" font-family="monospace" font-weight="bold" xml:space="preserve">demo/</text>
+  <path d="M46 72.5 V84.5 H58" stroke="#475569" fill="none"/>
+  <text x="62" y="88.5" text-anchor="start" fill="#f59e0b" font-size="12" font-family="monospace" font-weight="bold" xml:space="preserve">pom.xml  ·  mvnw  ·  mvnw.cmd</text>
+  <text x="440" y="88.5" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">build file + Maven wrapper</text>
+  <path d="M46 97.0 V109.0 H58" stroke="#475569" fill="none"/>
+  <text x="62" y="113.0" text-anchor="start" fill="#3b82f6" font-size="12" font-family="monospace" font-weight="bold" xml:space="preserve">src/main/java/com/example/demo/</text>
+  <path d="M72 121.5 V133.5 H84" stroke="#475569" fill="none"/>
+  <text x="88" y="137.5" text-anchor="start" fill="#3b82f6" font-size="12" font-family="monospace" xml:space="preserve">DemoApplication.java</text>
+  <text x="440" y="137.5" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">@SpringBootApplication — entry point</text>
+  <path d="M72 146.0 V158.0 H84" stroke="#475569" fill="none"/>
+  <text x="88" y="162.0" text-anchor="start" fill="#06b6d4" font-size="12" font-family="monospace" xml:space="preserve">controller/</text>
+  <text x="440" y="162.0" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">@Controller (pages) · @RestController (JSON)</text>
+  <path d="M72 170.5 V182.5 H84" stroke="#475569" fill="none"/>
+  <text x="88" y="186.5" text-anchor="start" fill="#a855f7" font-size="12" font-family="monospace" xml:space="preserve">service/</text>
+  <text x="440" y="186.5" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">@Service — business logic, @Transactional</text>
+  <path d="M72 195.0 V207.0 H84" stroke="#475569" fill="none"/>
+  <text x="88" y="211.0" text-anchor="start" fill="#22c55e" font-size="12" font-family="monospace" xml:space="preserve">repository/</text>
+  <text x="440" y="211.0" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">JpaRepository interfaces</text>
+  <path d="M72 219.5 V231.5 H84" stroke="#475569" fill="none"/>
+  <text x="88" y="235.5" text-anchor="start" fill="#ec4899" font-size="12" font-family="monospace" xml:space="preserve">model/  ·  dto/</text>
+  <text x="440" y="235.5" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">@Entity classes · request/response records</text>
+  <path d="M72 244.0 V256.0 H84" stroke="#475569" fill="none"/>
+  <text x="88" y="260.0" text-anchor="start" fill="#94a3b8" font-size="12" font-family="monospace" xml:space="preserve">exception/  ·  config/</text>
+  <text x="440" y="260.0" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">@RestControllerAdvice · @Configuration</text>
+  <path d="M46 268.5 V280.5 H58" stroke="#475569" fill="none"/>
+  <text x="62" y="284.5" text-anchor="start" fill="#22c55e" font-size="12" font-family="monospace" font-weight="bold" xml:space="preserve">src/main/resources/</text>
+  <path d="M72 293.0 V305.0 H84" stroke="#475569" fill="none"/>
+  <text x="88" y="309.0" text-anchor="start" fill="#22c55e" font-size="12" font-family="monospace" xml:space="preserve">application.yml</text>
+  <text x="440" y="309.0" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">port, datasource, logging, profiles</text>
+  <path d="M72 317.5 V329.5 H84" stroke="#475569" fill="none"/>
+  <text x="88" y="333.5" text-anchor="start" fill="#22c55e" font-size="12" font-family="monospace" xml:space="preserve">templates/</text>
+  <text x="440" y="333.5" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Thymeleaf HTML views</text>
+  <path d="M72 342.0 V354.0 H84" stroke="#475569" fill="none"/>
+  <text x="88" y="358.0" text-anchor="start" fill="#22c55e" font-size="12" font-family="monospace" xml:space="preserve">static/</text>
+  <text x="440" y="358.0" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">css/, js/, images/ served as-is</text>
+  <path d="M46 366.5 V378.5 H58" stroke="#475569" fill="none"/>
+  <text x="62" y="382.5" text-anchor="start" fill="#ef4444" font-size="12" font-family="monospace" font-weight="bold" xml:space="preserve">src/test/java/…</text>
+  <text x="440" y="382.5" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">JUnit 5 · @SpringBootTest · MockMvc</text>
+  <path d="M46 391.0 V403.0 H58" stroke="#475569" fill="none"/>
+  <text x="62" y="407.0" text-anchor="start" fill="#94a3b8" font-size="12" font-family="monospace" font-weight="bold" xml:space="preserve">target/</text>
+  <text x="440" y="407.0" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">build output (app.jar) — not committed</text>
+  <path d="M425 50 V420" stroke="#475569" stroke-dasharray="4 4"/>
+</svg>

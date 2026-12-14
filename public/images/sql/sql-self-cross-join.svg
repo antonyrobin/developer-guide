@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="t d">
+  <title id="t">SELF JOIN &amp; CROSS JOIN</title>
+  <desc id="d">Self join matches employees to their manager in the same table; cross join pairs every size with every colour.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="360" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">SELF JOIN &amp; CROSS JOIN</text>
+  <text x="120.0" y="62" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">employees e  (alias)</text>
+  <rect x="20" y="70" width="200" height="110" rx="6" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="20" y="70" width="200" height="22" rx="6" fill="#3b82f6" fill-opacity="0.25"/>
+  <text x="40.0" y="85" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">id</text>
+  <text x="95.0" y="85" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">name</text>
+  <text x="175.0" y="85" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">manager_id</text>
+  <path d="M20 92 H220" stroke="#475569" stroke-width="0.6"/>
+  <text x="40.0" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">1</text>
+  <text x="95.0" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Ana</text>
+  <text x="175.0" y="107" text-anchor="middle" fill="#64748b" font-size="11" font-family="monospace" font-style="italic" xml:space="preserve">NULL</text>
+  <path d="M20 114 H220" stroke="#475569" stroke-width="0.6"/>
+  <text x="40.0" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">2</text>
+  <text x="95.0" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Ben</text>
+  <text x="175.0" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">1</text>
+  <path d="M20 136 H220" stroke="#475569" stroke-width="0.6"/>
+  <text x="40.0" y="151" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">3</text>
+  <text x="95.0" y="151" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Cy</text>
+  <text x="175.0" y="151" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">1</text>
+  <path d="M20 158 H220" stroke="#475569" stroke-width="0.6"/>
+  <text x="40.0" y="173" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">4</text>
+  <text x="95.0" y="173" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Dee</text>
+  <text x="175.0" y="173" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">2</text>
+  <path d="M220 136 C 260 136, 260 103, 222 103" stroke="#f59e0b" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M220 180 C 270 180, 270 125, 222 125" stroke="#f59e0b" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="280" y="150" text-anchor="start" fill="#f59e0b" font-size="10" font-family="system-ui" xml:space="preserve">e.manager_id = m.id</text>
+  <text x="120.0" y="202" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">result</text>
+  <rect x="20" y="210" width="200" height="88" rx="6" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="20" y="210" width="200" height="22" rx="6" fill="#22c55e" fill-opacity="0.25"/>
+  <text x="70.0" y="225" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">employee</text>
+  <text x="170.0" y="225" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">manager</text>
+  <path d="M20 232 H220" stroke="#475569" stroke-width="0.6"/>
+  <text x="70.0" y="247" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Ben</text>
+  <text x="170.0" y="247" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Ana</text>
+  <path d="M20 254 H220" stroke="#475569" stroke-width="0.6"/>
+  <text x="70.0" y="269" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Cy</text>
+  <text x="170.0" y="269" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Ana</text>
+  <path d="M20 276 H220" stroke="#475569" stroke-width="0.6"/>
+  <text x="70.0" y="291" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Dee</text>
+  <text x="170.0" y="291" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Ben</text>
+  <path d="M380 50 V340" stroke="#475569" stroke-dasharray="4 4"/>
+  <text x="445.0" y="62" text-anchor="middle" fill="#a855f7" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">sizes</text>
+  <rect x="410" y="70" width="70" height="88" rx="6" fill="#1f1433" stroke="#a855f7" stroke-width="1.5"/>
+  <rect x="410" y="70" width="70" height="22" rx="6" fill="#a855f7" fill-opacity="0.25"/>
+  <text x="445.0" y="85" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">size</text>
+  <path d="M410 92 H480" stroke="#475569" stroke-width="0.6"/>
+  <text x="445.0" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">S</text>
+  <path d="M410 114 H480" stroke="#475569" stroke-width="0.6"/>
+  <text x="445.0" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">M</text>
+  <path d="M410 136 H480" stroke="#475569" stroke-width="0.6"/>
+  <text x="445.0" y="151" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">L</text>
+  <text x="505" y="125" text-anchor="middle" fill="#94a3b8" font-size="26" font-family="system-ui" xml:space="preserve">×</text>
+  <text x="570.0" y="62" text-anchor="middle" fill="#ec4899" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">colours</text>
+  <rect x="530" y="70" width="80" height="66" rx="6" fill="#2a1020" stroke="#ec4899" stroke-width="1.5"/>
+  <rect x="530" y="70" width="80" height="22" rx="6" fill="#ec4899" fill-opacity="0.25"/>
+  <text x="570.0" y="85" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">colour</text>
+  <path d="M530 92 H610" stroke="#475569" stroke-width="0.6"/>
+  <text x="570.0" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Red</text>
+  <path d="M530 114 H610" stroke="#475569" stroke-width="0.6"/>
+  <text x="570.0" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Blue</text>
+  <text x="682.5" y="62" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">3 × 2 = 6</text>
+  <rect x="630" y="70" width="105" height="154" rx="6" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="630" y="70" width="105" height="22" rx="6" fill="#22c55e" fill-opacity="0.25"/>
+  <text x="652.5" y="85" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">size</text>
+  <text x="705.0" y="85" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">colour</text>
+  <path d="M630 92 H735" stroke="#475569" stroke-width="0.6"/>
+  <text x="652.5" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">S</text>
+  <text x="705.0" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Red</text>
+  <path d="M630 114 H735" stroke="#475569" stroke-width="0.6"/>
+  <text x="652.5" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">S</text>
+  <text x="705.0" y="129" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Blue</text>
+  <path d="M630 136 H735" stroke="#475569" stroke-width="0.6"/>
+  <text x="652.5" y="151" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">M</text>
+  <text x="705.0" y="151" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Red</text>
+  <path d="M630 158 H735" stroke="#475569" stroke-width="0.6"/>
+  <text x="652.5" y="173" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">M</text>
+  <text x="705.0" y="173" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Blue</text>
+  <path d="M630 180 H735" stroke="#475569" stroke-width="0.6"/>
+  <text x="652.5" y="195" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">L</text>
+  <text x="705.0" y="195" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Red</text>
+  <path d="M630 202 H735" stroke="#475569" stroke-width="0.6"/>
+  <text x="652.5" y="217" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">L</text>
+  <text x="705.0" y="217" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Blue</text>
+  <text x="520" y="250" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">CROSS JOIN = Cartesian product</text>
+  <text x="520" y="272" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">every row of A with every row of B</text>
+  <text x="520" y="294" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">no ON clause · rows = |A| × |B|</text>
+</svg>
