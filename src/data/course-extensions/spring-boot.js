@@ -4,6 +4,10 @@
  * 3.3+ on Java 21 (jakarta.* packages, records, RestClient).
  */
 
+import gettingStarted from './spring-boot/getting-started.js';
+import webPages from './spring-boot/web-pages.js';
+import restApi from './spring-boot/rest-api.js';
+
 export default {
   examples: {
     'REST Controllers': [
@@ -737,5 +741,8 @@ record Cart(String id) {}
         'Readiness and liveness probes integrate directly with Kubernetes.',
       ],
     },
+    ...gettingStarted,
+    ...webPages,
+    ...restApi,
   ],
 };

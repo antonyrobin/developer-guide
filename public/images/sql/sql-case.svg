@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" role="img" aria-labelledby="t d">
+  <title id="t">SQL CASE Expression</title>
+  <desc id="d">CASE evaluates WHEN conditions top to bottom and returns the first matching THEN value, otherwise ELSE.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="300" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">SQL CASE Expression</text>
+  <rect x="20" y="110" width="120" height="50" rx="8" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="80.0" y="130.5" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">salary</text>
+  <text x="80.0" y="147.5" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">each row</text>
+  <rect x="200" y="55" width="220" height="48" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="310.0" y="83.0" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">WHEN salary &gt;= 120000</text>
+  <path d="M420 79 L480 79" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="450.0" y="73.0" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">match</text>
+  <rect x="485" y="55" width="140" height="48" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="555.0" y="83.0" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">THEN 'Senior'</text>
+  <path d="M310 103 L310 117" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="200" y="117" width="220" height="48" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="310.0" y="145.0" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">WHEN salary &gt;= 90000</text>
+  <path d="M420 141 L480 141" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="450.0" y="135.0" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">match</text>
+  <rect x="485" y="117" width="140" height="48" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="555.0" y="145.0" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">THEN 'Mid'</text>
+  <path d="M310 165 L310 179" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="200" y="179" width="220" height="48" rx="8" fill="#2a1f0b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="310.0" y="207.0" text-anchor="middle" fill="#f59e0b" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">ELSE</text>
+  <path d="M420 203 L480 203" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="450.0" y="197.0" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">no match</text>
+  <rect x="485" y="179" width="140" height="48" rx="8" fill="#2a1f0b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="555.0" y="207.0" text-anchor="middle" fill="#f59e0b" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">'Junior'</text>
+  <path d="M140 135 L198 79" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="650" y="140" text-anchor="start" fill="#e2e8f0" font-size="12" font-family="system-ui" xml:space="preserve">→ band</text>
+  <text x="380" y="270" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">First TRUE condition wins, order matters. Without ELSE, no match returns NULL.</text>
+</svg>

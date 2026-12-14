@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-labelledby="t d">
+  <title id="t">TCL: BEGIN, SAVEPOINT, ROLLBACK &amp; COMMIT</title>
+  <desc id="d">Timeline of a transaction: begin, update, savepoint, update, rollback to savepoint undoes only later work, commit makes changes permanent.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="330" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">TCL: BEGIN, SAVEPOINT, ROLLBACK &amp; COMMIT</text>
+  <rect x="20" y="70" width="108" height="46" rx="8" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="74.0" y="97.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">BEGIN</text>
+  <path d="M128 93 L141 93" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="143" y="70" width="108" height="46" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="197.0" y="97.0" text-anchor="middle" fill="#3b82f6" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">UPDATE A</text>
+  <path d="M251 93 L264 93" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="266" y="70" width="108" height="46" rx="8" fill="#1f1433" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="320.0" y="97.0" text-anchor="middle" fill="#a855f7" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">SAVEPOINT sp1</text>
+  <path d="M374 93 L387 93" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="389" y="70" width="108" height="46" rx="8" fill="#2a1f0b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="443.0" y="97.0" text-anchor="middle" fill="#f59e0b" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">UPDATE B</text>
+  <path d="M497 93 L510 93" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="512" y="70" width="108" height="46" rx="8" fill="#2a1212" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="566.0" y="97.0" text-anchor="middle" fill="#ef4444" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">ROLLBACK TO sp1</text>
+  <path d="M620 93 L633 93" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="635" y="70" width="108" height="46" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="689.0" y="97.0" text-anchor="middle" fill="#22c55e" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">COMMIT</text>
+  <path d="M561 116 C 561 165, 315 165, 315 120" stroke="#ef4444" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="438" y="172" text-anchor="middle" fill="#ef4444" font-size="11" font-family="system-ui" xml:space="preserve">undo UPDATE B only — UPDATE A is kept</text>
+  <rect x="60" y="200" width="300" height="80" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="210.0" y="227.0" text-anchor="middle" fill="#22c55e" font-size="13" font-family="system-ui" font-weight="bold" xml:space="preserve">COMMIT</text>
+  <text x="210.0" y="244.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">all changes become permanent and</text>
+  <text x="210.0" y="261.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">visible to other sessions</text>
+  <rect x="400" y="200" width="300" height="80" rx="8" fill="#2a1212" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="550.0" y="227.0" text-anchor="middle" fill="#ef4444" font-size="13" font-family="system-ui" font-weight="bold" xml:space="preserve">ROLLBACK</text>
+  <text x="550.0" y="244.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">undo everything since BEGIN</text>
+  <text x="550.0" y="261.0" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">(e.g. an error in the middle)</text>
+  <text x="380" y="310" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Autocommit mode: every statement is its own transaction unless you BEGIN one explicitly.</text>
+</svg>

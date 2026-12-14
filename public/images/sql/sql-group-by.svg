@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-labelledby="t d">
+  <title id="t">GROUP BY &amp; HAVING</title>
+  <desc id="d">Rows are filtered by WHERE, bucketed by department with GROUP BY, aggregated, then HAVING filters groups.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="330" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">GROUP BY &amp; HAVING</text>
+  <text x="90.0" y="52" text-anchor="middle" fill="#94a3b8" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">rows</text>
+  <rect x="20" y="60" width="140" height="154" rx="6" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+  <rect x="20" y="60" width="140" height="22" rx="6" fill="#94a3b8" fill-opacity="0.25"/>
+  <text x="55.0" y="75" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">dept</text>
+  <text x="125.0" y="75" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">salary</text>
+  <path d="M20 82 H160" stroke="#475569" stroke-width="0.6"/>
+  <text x="55.0" y="97" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">IT</text>
+  <text x="125.0" y="97" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">5000</text>
+  <path d="M20 104 H160" stroke="#475569" stroke-width="0.6"/>
+  <text x="55.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">HR</text>
+  <text x="125.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">3000</text>
+  <path d="M20 126 H160" stroke="#475569" stroke-width="0.6"/>
+  <text x="55.0" y="141" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">IT</text>
+  <text x="125.0" y="141" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">6000</text>
+  <path d="M20 148 H160" stroke="#475569" stroke-width="0.6"/>
+  <text x="55.0" y="163" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Sales</text>
+  <text x="125.0" y="163" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">4000</text>
+  <path d="M20 170 H160" stroke="#475569" stroke-width="0.6"/>
+  <text x="55.0" y="185" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">HR</text>
+  <text x="125.0" y="185" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">3500</text>
+  <path d="M20 192 H160" stroke="#475569" stroke-width="0.6"/>
+  <text x="55.0" y="207" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">IT</text>
+  <text x="125.0" y="207" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">4500</text>
+  <path d="M165 130 L210 130" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="187" y="110" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">GROUP BY</text>
+  <text x="187" y="122" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">dept</text>
+  <rect x="215" y="55" width="130" height="50" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="280.0" y="75.5" text-anchor="middle" fill="#3b82f6" font-size="13" font-family="system-ui" font-weight="bold" xml:space="preserve">IT</text>
+  <text x="280.0" y="92.5" text-anchor="middle" fill="#e2e8f0" font-size="10" font-family="monospace" xml:space="preserve">5000 · 6000 · 4500</text>
+  <rect x="215" y="115" width="130" height="50" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="280.0" y="135.5" text-anchor="middle" fill="#22c55e" font-size="13" font-family="system-ui" font-weight="bold" xml:space="preserve">HR</text>
+  <text x="280.0" y="152.5" text-anchor="middle" fill="#e2e8f0" font-size="10" font-family="monospace" xml:space="preserve">3000 · 3500</text>
+  <rect x="215" y="175" width="130" height="50" rx="8" fill="#2a1f0b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="280.0" y="195.5" text-anchor="middle" fill="#f59e0b" font-size="13" font-family="system-ui" font-weight="bold" xml:space="preserve">Sales</text>
+  <text x="280.0" y="212.5" text-anchor="middle" fill="#e2e8f0" font-size="10" font-family="monospace" xml:space="preserve">4000</text>
+  <path d="M350 130 L400 130" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="375" y="110" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">COUNT,</text>
+  <text x="375" y="122" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">AVG</text>
+  <text x="495.0" y="52" text-anchor="middle" fill="#a855f7" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">aggregated</text>
+  <rect x="405" y="60" width="180" height="88" rx="6" fill="#1f1433" stroke="#a855f7" stroke-width="1.5"/>
+  <rect x="405" y="60" width="180" height="22" rx="6" fill="#a855f7" fill-opacity="0.25"/>
+  <text x="435.0" y="75" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">dept</text>
+  <text x="485.0" y="75" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">cnt</text>
+  <text x="545.0" y="75" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">avg</text>
+  <path d="M405 82 H585" stroke="#475569" stroke-width="0.6"/>
+  <text x="435.0" y="97" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">IT</text>
+  <text x="485.0" y="97" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">3</text>
+  <text x="545.0" y="97" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">5166.67</text>
+  <path d="M405 104 H585" stroke="#475569" stroke-width="0.6"/>
+  <text x="435.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">HR</text>
+  <text x="485.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">2</text>
+  <text x="545.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">3250.00</text>
+  <path d="M405 126 H585" stroke="#475569" stroke-width="0.6"/>
+  <text x="435.0" y="141" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">Sales</text>
+  <text x="485.0" y="141" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">1</text>
+  <text x="545.0" y="141" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">4000.00</text>
+  <path d="M590 100 L625 100" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="607" y="80" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">HAVING</text>
+  <text x="607" y="92" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui" xml:space="preserve">cnt&gt;=2</text>
+  <text x="685.0" y="52" text-anchor="middle" fill="#22c55e" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">result</text>
+  <rect x="630" y="60" width="110" height="66" rx="6" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="630" y="60" width="110" height="22" rx="6" fill="#22c55e" fill-opacity="0.25"/>
+  <text x="660.0" y="75" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">dept</text>
+  <text x="715.0" y="75" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">cnt</text>
+  <path d="M630 82 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="660.0" y="97" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">IT</text>
+  <text x="715.0" y="97" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">3</text>
+  <path d="M630 104 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="660.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">HR</text>
+  <text x="715.0" y="119" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">2</text>
+  <rect x="20" y="250" width="720" height="64" rx="8" fill="#111827" stroke="#475569" stroke-width="1.5"/>
+  <text x="380" y="274" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">WHERE filters rows before grouping · HAVING filters groups after aggregation</text>
+  <text x="380" y="296" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Every non-aggregated column in SELECT must appear in GROUP BY.</text>
+</svg>

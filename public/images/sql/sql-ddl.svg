@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-labelledby="t d">
+  <title id="t">DDL: CREATE → ALTER → TRUNCATE → DROP</title>
+  <desc id="d">Lifecycle of a table under DDL commands: create the structure, alter it, truncate removes all rows but keeps structure, drop removes everything.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="330" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">DDL: CREATE → ALTER → TRUNCATE → DROP</text>
+  <text x="100" y="62" text-anchor="middle" fill="#22c55e" font-size="13" font-family="monospace" font-weight="bold" xml:space="preserve">CREATE TABLE</text>
+  <rect x="20" y="80" width="160" height="130" rx="8" fill="#0f2419" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="20" y="80" width="160" height="28" rx="8" fill="#22c55e" fill-opacity="0.25"/>
+  <text x="100" y="99" text-anchor="middle" fill="#e2e8f0" font-size="10" font-family="monospace" xml:space="preserve">id · name · email</text>
+  <text x="100" y="132" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="monospace" xml:space="preserve">(empty)</text>
+  <text x="100" y="232" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">structure created</text>
+  <path d="M182 145 L203 145" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="285" y="62" text-anchor="middle" fill="#3b82f6" font-size="13" font-family="monospace" font-weight="bold" xml:space="preserve">ALTER TABLE</text>
+  <rect x="205" y="80" width="160" height="130" rx="8" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="205" y="80" width="160" height="28" rx="8" fill="#3b82f6" fill-opacity="0.25"/>
+  <text x="285" y="99" text-anchor="middle" fill="#e2e8f0" font-size="10" font-family="monospace" xml:space="preserve">id · name · email · phone</text>
+  <text x="285" y="132" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">1 Ana …</text>
+  <text x="285" y="154" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">2 Ben …</text>
+  <text x="285" y="232" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">ADD / DROP / RENAME</text>
+  <path d="M367 145 L388 145" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="470" y="62" text-anchor="middle" fill="#f59e0b" font-size="13" font-family="monospace" font-weight="bold" xml:space="preserve">TRUNCATE TABLE</text>
+  <rect x="390" y="80" width="160" height="130" rx="8" fill="#2a1f0b" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="390" y="80" width="160" height="28" rx="8" fill="#f59e0b" fill-opacity="0.25"/>
+  <text x="470" y="99" text-anchor="middle" fill="#e2e8f0" font-size="10" font-family="monospace" xml:space="preserve">id · name · email · phone</text>
+  <text x="470" y="132" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="monospace" xml:space="preserve">(empty)</text>
+  <text x="470" y="232" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">all rows removed</text>
+  <path d="M552 145 L573 145" stroke="#94a3b8" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  <text x="655" y="62" text-anchor="middle" fill="#ef4444" font-size="13" font-family="monospace" font-weight="bold" xml:space="preserve">DROP TABLE</text>
+  <rect x="575" y="80" width="160" height="130" rx="8" fill="#2a1212" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="655" y="140" text-anchor="middle" fill="#ef4444" font-size="40" font-family="system-ui" xml:space="preserve">✕</text>
+  <text x="655" y="180" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">no table</text>
+  <text x="655" y="232" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">table + data gone</text>
+  <rect x="20" y="252" width="720" height="62" rx="8" fill="#111827" stroke="#475569" stroke-width="1.5"/>
+  <text x="380" y="276" text-anchor="middle" fill="#e2e8f0" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">DDL changes the STRUCTURE (schema), not individual rows.</text>
+  <text x="380" y="298" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Auto-commits in MySQL and Oracle · transactional (can ROLLBACK) in PostgreSQL, SQL Server and SQLite</text>
+</svg>

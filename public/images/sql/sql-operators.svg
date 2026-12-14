@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-labelledby="t d">
+  <title id="t">SQL Comparison &amp; Arithmetic Operators</title>
+  <desc id="d">Table of comparison operators with examples and arithmetic operators with example results.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="760" height="420" rx="12" fill="#0f172a"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#e2e8f0" font-size="16" font-family="system-ui" font-weight="bold" xml:space="preserve">SQL Comparison &amp; Arithmetic Operators</text>
+  <text x="210.0" y="52" text-anchor="middle" fill="#3b82f6" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">Comparison — return TRUE / FALSE / UNKNOWN</text>
+  <rect x="20" y="60" width="380" height="243" rx="6" fill="#111c33" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="20" y="60" width="380" height="27" rx="6" fill="#3b82f6" fill-opacity="0.25"/>
+  <text x="60.0" y="80" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">operator</text>
+  <text x="160.0" y="80" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">meaning</text>
+  <text x="310.0" y="80" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">example</text>
+  <path d="M20 87 H400" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">=</text>
+  <text x="160.0" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">equal</text>
+  <text x="310.0" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">city = 'Paris'</text>
+  <path d="M20 114 H400" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="134" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">&lt;&gt; / !=</text>
+  <text x="160.0" y="134" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">not equal</text>
+  <text x="310.0" y="134" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">status &lt;&gt; 'closed'</text>
+  <path d="M20 141 H400" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="161" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">&lt;  &lt;=</text>
+  <text x="160.0" y="161" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">less (or equal)</text>
+  <text x="310.0" y="161" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">age &lt; 18</text>
+  <path d="M20 168 H400" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="188" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">&gt;  &gt;=</text>
+  <text x="160.0" y="188" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">greater (or equal)</text>
+  <text x="310.0" y="188" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">salary &gt;= 50000</text>
+  <path d="M20 195 H400" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="215" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">BETWEEN</text>
+  <text x="160.0" y="215" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">inclusive range</text>
+  <text x="310.0" y="215" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">price BETWEEN 10 AND 20</text>
+  <path d="M20 222 H400" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="242" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">IN</text>
+  <text x="160.0" y="242" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">in a list</text>
+  <text x="310.0" y="242" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">country IN ('PT','ES')</text>
+  <path d="M20 249 H400" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="269" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">LIKE</text>
+  <text x="160.0" y="269" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">pattern</text>
+  <text x="310.0" y="269" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">name LIKE 'A%'</text>
+  <path d="M20 276 H400" stroke="#475569" stroke-width="0.6"/>
+  <text x="60.0" y="296" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">IS NULL</text>
+  <text x="160.0" y="296" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">missing value</text>
+  <text x="310.0" y="296" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">phone IS NULL</text>
+  <text x="580.0" y="52" text-anchor="middle" fill="#f59e0b" font-size="12" font-family="system-ui" font-weight="bold" xml:space="preserve">Arithmetic — compute values</text>
+  <rect x="420" y="60" width="320" height="243" rx="6" fill="#2a1f0b" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="420" y="60" width="320" height="27" rx="6" fill="#f59e0b" fill-opacity="0.25"/>
+  <text x="475.0" y="80" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">expr</text>
+  <text x="635.0" y="80" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" font-weight="bold" xml:space="preserve">result</text>
+  <path d="M420 87 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="475.0" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">7 + 3</text>
+  <text x="635.0" y="107" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">10</text>
+  <path d="M420 114 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="475.0" y="134" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">7 - 3</text>
+  <text x="635.0" y="134" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">4</text>
+  <path d="M420 141 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="475.0" y="161" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">7 * 3</text>
+  <text x="635.0" y="161" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">21</text>
+  <path d="M420 168 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="475.0" y="188" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">7 / 2</text>
+  <text x="635.0" y="188" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">3 (int ÷ int; MySQL 3.5)</text>
+  <path d="M420 195 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="475.0" y="215" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">7.0 / 2</text>
+  <text x="635.0" y="215" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">3.5</text>
+  <path d="M420 222 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="475.0" y="242" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">7 % 3</text>
+  <text x="635.0" y="242" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">1  (modulo)</text>
+  <path d="M420 249 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="475.0" y="269" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">price * qty</text>
+  <text x="635.0" y="269" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">line total</text>
+  <path d="M420 276 H740" stroke="#475569" stroke-width="0.6"/>
+  <text x="475.0" y="296" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="monospace" xml:space="preserve">NULL + 1</text>
+  <text x="635.0" y="296" text-anchor="middle" fill="#64748b" font-size="11" font-family="monospace" font-style="italic" xml:space="preserve">NULL</text>
+  <text x="30" y="330" text-anchor="start" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">LIKE:  % = any number of chars   _ = exactly one char</text>
+  <text x="30" y="350" text-anchor="start" fill="#94a3b8" font-size="11" font-family="monospace" xml:space="preserve">'A%' starts with A · '%son' ends with son</text>
+  <text x="580" y="330" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">MySQL: MOD(7,3) also works</text>
+  <text x="580" y="350" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui" xml:space="preserve">Oracle: no %, use MOD()</text>
+  <rect x="20" y="370" width="720" height="36" rx="8" fill="#111827" stroke="#475569" stroke-width="1.5"/>
+  <text x="380" y="393" text-anchor="middle" fill="#e2e8f0" font-size="11" font-family="system-ui" xml:space="preserve">Any comparison or arithmetic with NULL yields NULL/UNKNOWN — use IS NULL, never = NULL.</text>
+</svg>
