@@ -1,0 +1,19 @@
+// Cloudflare Workers deployment: a static-assets Worker serving the Vite build.
+// Having this file stops `wrangler deploy` from auto-configuring the project
+// (which installs the latest @cloudflare/vite-plugin and needs Vite 7+).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Must match the Worker's name in the Cloudflare dashboard.
+  "name": "developer-guide",
+  "compatibility_date": "2025-09-01",
+  "build": {
+    "command": "npm run build"
+  },
+  "assets": {
+    "directory": "./dist",
+    // /react serves dist/react.html (the SEO-prerendered page) without a redirect.
+    "html_handling": "auto-trailing-slash",
+    // Unknown routes fall back to index.html so React Router handles them.
+    "not_found_handling": "single-page-application"
+  }
+}
